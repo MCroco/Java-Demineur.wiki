@@ -1,6 +1,6 @@
 ## Goal : 
 
-Initiate the lines and the colons and define the coordinates of the bombs.
+Initiates the lines and the colons and define the coordinates of the bombs.
 
 ### How it works : 
 
