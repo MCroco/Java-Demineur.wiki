@@ -5,4 +5,11 @@ The shown table has on the X and Y line at position 0 a numbered grid so the pla
 The steps of the table creation : 
 
 * The table is filled with bombs according to the level of difficulty predefined in our code.
-* Once the table  is filled with bombs the numbers are added next to the bombs
+* Every time a bomb is put the bomb counter increments by 1.
+* Once the table  is filled with bombs the numbers are added next to the bombs.
+
+
+The program needs verification to know if it is in a corner, in the middle of one of the limit lines, or in the middle of the table.
+
+Once the bombs and the numbers are there, the first line on X and Y is filled with the numbers for creating a easy way to position a box during the game.
+
