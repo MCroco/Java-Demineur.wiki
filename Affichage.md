@@ -1,6 +1,6 @@
 For showing the child table we need methods that permit to show  the boxes that are chosen by checking the value in the mother table and putting the value in the table shown to the user.
 
-The steps in this class : 
+### The steps in this class : 
 
 1. Choose the different level that you want to play for.
 
