@@ -1,6 +1,8 @@
-@author Nathan
-@author Guillaume
-@author Constantin
+@author Nathan HENRY
+@author Guillaume MIRICA
+@author Constantin VANDEN HERREWEGEN
+
+Group 14 2TL2
 
 In this Hub you will find the best game of minesweeper in the history of minesweeper. You will need 2 people to play this awesome game! Play ii in your network with you bff ! 
 
