@@ -1,6 +1,6 @@
 @author Nathan HENRY
-@author Guillaume MIRICA
-@author Constantin VANDEN HERREWEGEN
+@author Constantin MIRICA
+@author Guillaume VANDEN HERREWEGEN
 
 Group 14 2TL2
 
